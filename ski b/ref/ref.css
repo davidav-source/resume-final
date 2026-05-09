@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+    text-align: left;
+    background-color: rgb(53, 66, 89);
+    color: antiquewhite;
+}
+nav{
+    text-align: center;
+    color: black;
+    padding: 5% 0;
+}
+
+body{
+    background-color: indianred;
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: calc(2px + 1vw);
+}
+
+footer{
+    background-color: rgb(194, 222, 209);
+    padding: 3% 0;
+    color: black;
+    text-align: center;
+}
+
+nav li{
+    width: 100%;
+    background-color: antiquewhite;
+    border: 1px solid black;
+    margin: 60% 0;
+}
+
+table{
+    text-align: center;
+    margin: auto;
+    margin-bottom: 3%;
+    margin-top: 10%;
+    width: 80%;
+
+}
+nav ul{
+    padding-left: 0;
+    color: black;
+    list-style: none;
+}
+
+main {
+    background-color: rgb(205, 194, 174);
+    width: 100%;
+    padding: 2%;
+    height: 100vh;
+}
+main div {
+    height: 100%;
+    padding-top: 10%;
+
+}
+
+tr, td{
+    padding: 2% 4%;
+}
+border{
+    padding: 5% 5%;
+}
+#container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+nav {
+    width: 30%;
+    background-color: indianred;
+    padding: 3% 5%;
+}
+
+#page-wrapper {
+    width: 80%;
+    margin: auto;
+}
+table {
+    margin-left: 20
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+nav {
+    width: 20%;
+    background-color: lemonchiffon;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+}
+
+nav a {
+    display: block;
+    text-align: center;
+    padding: 10% 0;
+}
+
+@media screen and (max-width: 1000px) {
+    #container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    header {
+        text-align: center;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: row;
+    }
+    nav li {
+        margin: auto 5%;
+    }
+
+}

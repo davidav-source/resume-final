@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+nav li {
+    width: 100%;
+    margin: 2% 0;
+    background-color: antiquewhite;
+    border: 1px solid black;
+    margin: 60% 0;
+    }
+nav {
+    text-align: center;
+    color: rgb(168, 35, 35);
+    padding: 2%;
+    display: flex;
+}
+header {
+    text-align: left;
+    background-color: rgb(168, 35, 35);
+    color: antiquewhite;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    border: 5px solid white;
+    max-width: 80%;
+    height: auto;
+}
+
+body {
+    color: rgb(168, 35, 35);
+    background-color: rgb(254, 255, 211);
+}
+
+footer{
+    background-color: darkblue;
+    padding: 2%;
+    color: antiquewhite;
+}
+nav a {
+    color: antiquewhite;
+    border: 1px solid black;
+    text-decoration: none;
+    display: block;
+    background-color: rgb(168, 35, 35);
+    display: block;
+    padding: 10% 0;
+
+}
+footer a {
+    color: lightblue;
+}
+main {
+    height: 100vh;
+    background-color: darkred;
+    padding-top: 10%;
+    font-family: Georgia, serif;
+    font-size: 1.1em;
+}
+div {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+#page-wrapper {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    visibility: hidden;
+}
+main p{
+    color: antiquewhite;
+    text-align: left;
+}
+nav {
+    background-color: darkkhaki;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+    list-style: none;
+}
+
+main p {
+    padding: 0 5%;
+}
+
+
+#content {
+    display: flex;
+    flex-direction: row;
+    padding: 3%;
+    width: 100%;
+}
+
+#content img {
+    width: 80%;
+    height: auto;
+}
+
+#content p {
+    width: 80%;
+}
+
+main a {
+    color: lightblue;
+}
+footer p {
+    text-align: center;
+}
+    label {
+
+}
+    input {
+    margin: 0 3%;
+    }
+button {
+    
+}
+@media screen and (max-width: 1100px){
+    #container {
+        flex-direction: column;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: row;
+    }
+    nav li {
+        margin: auto 5%;
+    }
+
+    header {
+        text-align: center;
+    }
+    #content {
+        flex-direction: column;
+        align-items: center;
+    }
+    main p{
+        font-size: 1em;
+    }
+    #content p {
+        font-size: 1em;
+        margin-top: 5%;
+    }
+    main img{
+        max-width: 60%;
+    }
+    footer p {
+        text-align: center;
+    }
+}
